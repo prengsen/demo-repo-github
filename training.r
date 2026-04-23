@@ -1,1 +1,5 @@
 print("Archivo de entrenamiento de modelos.")
+print("HOla a todos")
+print("HOla a todos")
+print("HOla a todos")
+print("HOla a todos")
